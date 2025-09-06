@@ -1,0 +1,178 @@
+body{
+    background-color: #f3e5d8;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    max-width:100%;
+}
+.white{
+    background-color: white;
+    display:flex;
+    flex-direction:column;
+    max-width:100%;
+    width: 500px;
+    border-radius: 10px;
+    padding: 20px;
+    /* flex-wrap: wrap; */
+    /* padding-left: 40px; */
+    /* justify-content: center; */
+    margin-top:50px;
+    margin-bottom: 50px;
+    
+}
+/* .wrapper{
+    width: "100%";
+    max-width: 85%;
+    margin: 0 auto;
+} */
+
+/* centers horizontally */
+/* centers vertically if container has height */
+
+/* .image {
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+  margin:auto;   
+  margin-top: 20px;
+  
+} */
+
+img {
+    max-width: 100%;
+  /* width: 500px;  YOU SETTING THE WIDTH IS NOT REQUIRED SINCE IT JUST A IMAGE AND IT ALREADY INSIDE A DIV*/
+  border-radius: 20px;
+}
+
+/* .image img{
+    width: 500px;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding-left: 30px;
+    
+} */
+/* .simple{
+    padding: 30px;
+    padding-bottom: 10px;
+} */
+.simple p{
+    font-size: 14px;
+    line-height: 1.6;
+    color: #8d8985;
+    font-weight: 700;
+}
+.preparation{
+    /* margin-left: 50px; you don't need margin, */
+    background-color: #f1d2e6;
+    /* padding-left: 30px;
+    padding-bottom: 10px;
+    padding-top: 10px; */
+    padding:20px;
+    border-radius: 10px;
+    /* display: flex;
+    flex-direction: column;
+    gap: 5px; */
+}
+.preparation ul{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -10px;
+}
+.preparation h4{
+    color: #602942;
+    font-size: 20px;
+}
+.preparation ul li::marker{
+    color: #602942;
+}
+.ingredient{
+    /* padding: 30px; */
+    padding-top:0;
+}
+.ingredient h3{
+    color: #825137;
+    font-size: 30px;
+}
+/* .ingredient li{
+    margin-right: 30px;
+} */
+.ingredient ul li::marker{
+    color: #825137;
+}
+.ingredient ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding:0;
+    /* margin-top: -18px; */
+}
+.ingredient li{
+    color: #8f6f45;
+}
+.instruction{
+    /* padding: 30px;
+    padding-top: 0; */
+    padding: 0;
+   
+}
+.instruction h4{
+    color: #825137;
+    font-size: 30px;
+}
+.instruction span{
+    line-height: 1.6;
+}
+.instruction b{
+    margin-left: 10px;
+    color: #746f69;
+}
+.instruction span{
+    color: #928f8c;
+    font-weight: 600;
+}
+.instruction ol li::marker{
+    color: #825137;
+}
+.instruction ol{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* margin-top: -20px; */
+    padding: 0;
+}
+.nutrition{
+    padding: 0;
+}
+
+.nutrition h3{
+    color: #825137;
+    font-size: 30px;
+}
+.nutrition p{
+    color:  #837863;
+    font-weight: 500;
+}
+.container{
+    display:flex ;
+    flex-direction: column;
+    gap:10px;
+    margin:auto;
+}
+.text2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    
+}
+.underline{
+    border-bottom: 1px solid gray;
+    margin-top:0.5px;
+}
+.nutrition .container .text2 .gram{
+    color: #825137;
+}
+li, ul::marker{
+    margin-right: 30px;
+    list-style-position: inside;
+}
